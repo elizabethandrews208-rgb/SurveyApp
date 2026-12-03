@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pollen – Beautiful Surveys, Instant Insights</title>
+<meta name="description" content="Create surveys, collect answers and see live results with charts. Everything runs in your browser.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gBrand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f46e5"/><stop offset="1" stop-color="#06b6d4"/></linearGradient>
+    <linearGradient id="gSun" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd24d"/><stop offset="1" stop-color="#ff9f1c"/></linearGradient>
+    <linearGradient id="gMint" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#10b981"/></linearGradient>
+    <linearGradient id="gCoral" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fb7185"/><stop offset="1" stop-color="#f43f5e"/></linearGradient>
+  </defs>
+</svg>
+
+<header class="nav">
+  <a class="brand" href="#top"><span class="logo" aria-hidden="true">🌼</span>Pollen</a>
+  <nav aria-label="Main"><a href="#survey">Take survey</a><a href="#results">Results</a><a href="#build">Build</a><a href="#how">How it works</a></nav>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="orb o1"></div><div class="orb o2"></div>
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill">📊 Free · No sign-up · Private to your browser</span>
+        <h1>Ask better questions. Get <em>clearer answers.</em></h1>
+        <p>Build a survey in minutes, collect responses and watch live charts, scores and comments appear instantly.</p>
+        <a class="btn" href="#survey">Take the sample survey</a>
+        <a class="btn ghost" href="#build">Build your own</a>
+      </div>
+      <div class="hero-art">
+        <svg viewBox="0 0 520 460" role="img" aria-label="A survey clipboard with check marks, a bar chart and star ratings">
+          <circle cx="260" cy="230" r="205" fill="#fff" opacity=".13"/>
+          <rect x="120" y="40" width="250" height="360" rx="26" fill="#fff"/>
+          <rect x="196" y="24" width="98" height="44" rx="14" fill="url(#gSun)"/><rect x="224" y="14" width="42" height="22" rx="11" fill="#fff" stroke="#ffb02e" stroke-width="5"/>
+          <g>
+            <rect x="148" y="94" width="26" height="26" rx="8" fill="url(#gMint)"/><path d="M155 107l6 6 11-12" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="186" y="100" width="150" height="12" rx="6" fill="#d9ddff"/>
+            <rect x="148" y="136" width="26" height="26" rx="8" fill="url(#gMint)"/><path d="M155 149l6 6 11-12" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="186" y="142" width="110" height="12" rx="6" fill="#d9ddff"/>
+            <rect x="148" y="178" width="26" height="26" rx="8" fill="#fff" stroke="#c7ccf5" stroke-width="3"/><rect x="186" y="184" width="130" height="12" rx="6" fill="#d9ddff"/>
+          </g>
+          <g transform="translate(150 230)"><rect width="190" height="104" rx="16" fill="#f1f2ff"/>
+            <rect x="20" y="58" width="22" height="34" rx="6" fill="url(#gBrand)"/><rect x="54" y="38" width="22" height="54" rx="6" fill="url(#gMint)"/><rect x="88" y="22" width="22" height="70" rx="6" fill="url(#gSun)"/><rect x="122" y="46" width="22" height="46" rx="6" fill="url(#gCoral)"/><rect x="156" y="30" width="22" height="62" rx="6" fill="url(#gBrand)"/></g>
+          <g transform="translate(396 130) rotate(8)"><rect width="104" height="46" rx="23" fill="#fff"/><g fill="url(#gSun)"><path d="M22 12l4 9 10 1-7.5 6.5 2.5 10-9-5.5-9 5.5 2.5-10L8 22l10-1z" transform="translate(0 -2) scale(.9)"/><path d="M52 12l4 9 10 1-7.5 6.5 2.5 10-9-5.5-9 5.5 2.5-10L38 22l10-1z" transform="translate(0 -2) scale(.9)"/><path d="M82 12l4 9 10 1-7.5 6.5 2.5 10-9-5.5-9 5.5 2.5-10L68 22l10-1z" transform="translate(0 -2) scale(.9)"/></g></g>
+          <g transform="translate(34 300) rotate(-12)"><rect width="22" height="150" rx="6" fill="url(#gCoral)"/><path d="M0 150l11 30 11-30z" fill="#ffd9b0"/><path d="M6 170l5 10 5-10z" fill="#333"/></g>
+          <g fill="url(#gSun)"><circle cx="446" cy="330" r="12"/><circle cx="60" cy="110" r="9"/></g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAKE SURVEY -->
+  <section class="sec" id="survey">
+    <div class="wrap">
+      <div class="head"><span class="eyebrow">Take the survey</span><h2 id="svTitle">Survey</h2><p id="svDesc"></p></div>
+      <div class="take">
+        <div class="card wizard" id="wizard">
+          <div class="prog"><div class="bar" aria-hidden="true"><span id="barFill"></span></div><p id="progLabel" class="plabel"></p></div>
+          <div id="qBox" class="qbox" tabindex="-1"></div>
+          <p id="qErr" class="err" role="alert"></p>
+          <div class="wact"><button class="btn ghost-d" id="bBack" type="button">← Back</button><button class="btn" id="bNext" type="button">Next →</button></div>
+        </div>
+        <div class="card thanks" id="thanks" hidden>
+          <svg viewBox="0 0 260 200" role="img" aria-label="A trophy with confetti">
+            <circle cx="130" cy="100" r="90" fill="#e8fff5"/>
+            <path d="M92 50h76v44a38 38 0 0 1-76 0z" fill="url(#gSun)"/><path d="M92 62H72a8 8 0 0 0-8 8c0 20 14 34 30 34M168 62h20a8 8 0 0 1 8 8c0 20-14 34-30 34" fill="none" stroke="#ffb02e" stroke-width="8" stroke-linecap="round"/>
+            <rect x="122" y="132" width="16" height="26" fill="#ffb02e"/><rect x="100" y="156" width="60" height="14" rx="7" fill="url(#gBrand)"/><path d="M114 80l12 12 22-24" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <g fill="#f43f5e"><rect x="40" y="40" width="12" height="6" transform="rotate(30 40 40)"/><rect x="210" y="56" width="12" height="6" transform="rotate(-25 210 56)"/></g><g fill="#4f46e5"><rect x="214" y="130" width="12" height="6" transform="rotate(40 214 130)"/><rect x="34" y="124" width="12" height="6" transform="rotate(-35 34 124)"/></g><g fill="#10b981"><circle cx="60" cy="168" r="6"/><circle cx="200" cy="30" r="5"/></g>
+          </svg>
+          <h3>Thank you!</h3><p>Your answers were saved on this device. See how everyone responded below.</p>
+          <div class="wact"><a class="btn" href="#results">View results</a><button class="btn ghost-d" id="again" type="button">Submit another response</button></div>
+        </div>
+        <aside class="side-art" aria-hidden="true">
+          <svg viewBox="0 0 300 440"><rect width="300" height="440" rx="30" fill="url(#gBrand)"/><circle cx="250" cy="60" r="80" fill="#ffd24d" opacity=".3"/><circle cx="40" cy="400" r="90" fill="#fb7185" opacity=".3"/>
+            <g transform="translate(40 80)"><rect width="220" height="170" rx="22" fill="#fff"/><rect x="20" y="24" width="120" height="12" rx="6" fill="#c7ccf5"/>
+              <g fill="none" stroke="#c7ccf5" stroke-width="4"><circle cx="34" cy="70" r="11"/><circle cx="34" cy="106" r="11"/><circle cx="34" cy="142" r="11"/></g><circle cx="34" cy="106" r="6" fill="#10b981"/>
+              <rect x="56" y="64" width="110" height="12" rx="6" fill="#e6e8ff"/><rect x="56" y="100" width="140" height="12" rx="6" fill="#d9fbe9"/><rect x="56" y="136" width="90" height="12" rx="6" fill="#e6e8ff"/></g>
+            <g transform="translate(60 280)"><circle cx="40" cy="40" r="40" fill="#ffd24d"/><circle cx="40" cy="34" r="14" fill="#fff"/><path d="M14 72a26 26 0 0 1 52 0z" fill="#fff"/></g>
+            <g transform="translate(150 300)"><circle cx="40" cy="40" r="40" fill="#34d399"/><circle cx="40" cy="34" r="14" fill="#fff"/><path d="M14 72a26 26 0 0 1 52 0z" fill="#fff"/></g>
+            <text x="150" y="420" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="800" font-size="18" fill="#fff">Your voice matters</text></svg>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section class="sec alt" id="results">
+    <div class="wrap">
+      <div class="head"><span class="eyebrow">Live results</span><h2>See what people think</h2></div>
+      <div class="tools"><button class="btn sm" id="demo" type="button">✨ Add demo responses</button><button class="btn sm ghost-d" id="export" type="button">⬇ Export CSV</button><button class="btn sm ghost-d" id="clear" type="button">Clear responses</button></div>
+      <div class="tiles" id="tiles"></div>
+      <div class="charts" id="charts"></div>
+      <div class="empty" id="empty">
+        <svg viewBox="0 0 240 160" role="img" aria-label="An empty chart"><rect width="240" height="160" rx="22" fill="#eef0ff"/><path d="M36 124h168" stroke="#c7ccf5" stroke-width="5" stroke-linecap="round"/><g fill="#d5d9fb"><rect x="52" y="84" width="24" height="40" rx="6"/><rect x="92" y="60" width="24" height="64" rx="6"/><rect x="132" y="74" width="24" height="50" rx="6"/><rect x="172" y="44" width="24" height="80" rx="6"/></g><circle cx="196" cy="34" r="12" fill="url(#gSun)"/></svg>
+        <p>No responses yet. Take the survey above or add some demo responses to see the charts.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BUILDER -->
+  <section class="sec" id="build">
+    <div class="wrap">
+      <div class="head"><span class="eyebrow">Build your own</span><h2>Design your survey</h2><p>Edit the questions, then save. The survey above updates instantly.</p></div>
+      <div class="builder">
+        <div class="card">
+          <label class="f">Survey title<input id="bTitle" maxlength="80"></label>
+          <label class="f">Short description<input id="bDesc" maxlength="160"></label>
+          <div id="qList" class="qlist"></div>
+          <div class="addrow" role="group" aria-label="Add a question">
+            <span>Add:</span>
+            <button class="chip" type="button" data-add="choice">Single choice</button><button class="chip" type="button" data-add="multi">Multiple choice</button>
+            <button class="chip" type="button" data-add="rating">Star rating</button><button class="chip" type="button" data-add="nps">Scale 0–10</button><button class="chip" type="button" data-add="text">Short text</button>
+          </div>
+          <p id="bMsg" class="msg" role="status" aria-live="polite"></p>
+          <div class="wact"><button class="btn" id="bSave" type="button">Save survey</button><button class="btn ghost-d" id="bReset" type="button">Reset to sample</button></div>
+        </div>
+        <aside class="build-art" aria-hidden="true">
+          <svg viewBox="0 0 300 380"><rect width="300" height="380" rx="30" fill="url(#gMint)"/><circle cx="240" cy="50" r="70" fill="#fff" opacity=".18"/><circle cx="50" cy="340" r="80" fill="#4f46e5" opacity=".25"/>
+            <g transform="translate(46 70)"><rect width="208" height="190" rx="22" fill="#fff"/><rect x="20" y="22" width="110" height="12" rx="6" fill="#7bdcb5"/>
+              <rect x="20" y="54" width="168" height="34" rx="12" fill="#eafaf3" stroke="#bfeedb" stroke-width="3"/><rect x="20" y="100" width="168" height="34" rx="12" fill="#eafaf3" stroke="#bfeedb" stroke-width="3"/><rect x="20" y="146" width="100" height="26" rx="13" fill="url(#gSun)"/></g>
+            <g transform="translate(190 250) rotate(25)"><rect width="22" height="110" rx="6" fill="url(#gCoral)"/><path d="M0 110l11 28 11-28z" fill="#ffd9b0"/></g>
+            <text x="150" y="346" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="800" font-size="18" fill="#fff">Create in minutes</text></svg>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="sec alt" id="how">
+    <div class="wrap">
+      <div class="head"><span class="eyebrow">How it works</span><h2>From question to insight</h2></div>
+      <div class="cards">
+        <article class="card c">
+          <div class="pic"><svg viewBox="0 0 300 170" role="img" aria-label="A pencil drawing a list"><rect width="300" height="170" fill="#eef0ff"/><rect x="70" y="30" width="150" height="110" rx="16" fill="#fff" stroke="#d3d7fb" stroke-width="3"/><rect x="90" y="52" width="80" height="10" rx="5" fill="#b9bff3"/><rect x="90" y="76" width="110" height="10" rx="5" fill="#d9ddff"/><rect x="90" y="100" width="64" height="10" rx="5" fill="#d9ddff"/><g transform="translate(190 80) rotate(35)"><rect width="16" height="70" rx="5" fill="url(#gCoral)"/><path d="M0 70l8 20 8-20z" fill="#ffd9b0"/></g></svg></div>
+          <h3>1. Create</h3><p>Add choice, rating, scale and text questions with one click.</p>
+        </article>
+        <article class="card c">
+          <div class="pic"><svg viewBox="0 0 300 170" role="img" aria-label="People answering on phones"><rect width="300" height="170" fill="#e9fff6"/><rect x="62" y="28" width="62" height="118" rx="12" fill="#1e1b4b"/><rect x="68" y="40" width="50" height="92" rx="6" fill="#fff"/><circle cx="82" cy="62" r="6" fill="url(#gMint)"/><rect x="94" y="58" width="18" height="8" rx="4" fill="#cfe"/><circle cx="82" cy="86" r="6" fill="#d3d7fb"/><rect x="94" y="82" width="18" height="8" rx="4" fill="#e6e8ff"/><rect x="176" y="40" width="62" height="118" rx="12" fill="#1e1b4b" transform="rotate(8 207 99)"/><rect x="182" y="52" width="50" height="92" rx="6" fill="#fff" transform="rotate(8 207 99)"/><g fill="url(#gSun)" transform="rotate(8 207 99)"><circle cx="196" cy="76" r="6"/><circle cx="208" cy="76" r="6"/><circle cx="220" cy="76" r="6"/></g></svg></div>
+          <h3>2. Collect</h3><p>Share the survey and gather responses with a friendly, step-by-step form.</p>
+        </article>
+        <article class="card c">
+          <div class="pic"><svg viewBox="0 0 300 170" role="img" aria-label="Charts and a score gauge"><rect width="300" height="170" fill="#fff6e8"/><g transform="translate(40 36)"><rect width="150" height="100" rx="14" fill="#fff"/><rect x="18" y="52" width="20" height="34" rx="5" fill="url(#gBrand)"/><rect x="48" y="30" width="20" height="56" rx="5" fill="url(#gMint)"/><rect x="78" y="18" width="20" height="68" rx="5" fill="url(#gSun)"/><rect x="108" y="40" width="20" height="46" rx="5" fill="url(#gCoral)"/></g><g transform="translate(210 70)"><path d="M0 60a40 40 0 0 1 80 0" fill="none" stroke="#ffe0b5" stroke-width="14" stroke-linecap="round"/><path d="M0 60a40 40 0 0 1 62-33" fill="none" stroke="url(#gMint)" stroke-width="14" stroke-linecap="round"/></g></svg></div>
+          <h3>3. Analyse</h3><p>See bar charts, averages and a net promoter score update instantly.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="#top"><span class="logo" aria-hidden="true">🌼</span>Pollen</a>
+    <small>Demo app. Surveys and responses are stored only in this browser.</small>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html> 
